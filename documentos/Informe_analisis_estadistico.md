@@ -6,7 +6,7 @@
 - Carrera: Medicina Humana.
 - Curso: Métodos Estadísticos.
 - Autor: Zaira Stephany Aquino Fernandez.
-- Grupo: 06.
+- Grupo: 05.
 - Periodo académico: 2026-2.
 
 ## 1. Título
