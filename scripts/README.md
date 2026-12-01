@@ -1,7 +1,7 @@
-Scripts estadísticos
+# Scripts estadísticos
 Esta carpeta contiene los códigos utilizados para el procesamiento y análisis de datos.
 
-Procedimientos
+# Procedimientos
 Importación de bases de datos.
 Limpieza y transformación de datos.
 Estadística descriptiva.
