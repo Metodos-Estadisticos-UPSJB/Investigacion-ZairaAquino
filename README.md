@@ -16,7 +16,9 @@ Repositorio destinado a la documentación del proceso de análisis de datos medi
 5. Visualización de resultados.
 6. Interpretación y conclusiones.
 ## Estado del proyecto
-En desarrollo.
+
+Finalizado. Se ha completado la organización del repositorio, la documentación metodológica, el análisis estadístico descriptivo y la representación gráfica de los resultados.
+
 ## Autor
 
 - Zaira Stephany Aquino Fernandez
