@@ -1,6 +1,6 @@
 # Análisis estadístico del tratamiento de la artritis
 # Métodos Estadísticos - UPSJB
-# Autor: Zaira Stephany Aquino Fernandez
+# Autor: Zaira Stephany Aquino Fernandez 
 
 # Frecuencias obtenidas de la base de datos
 femenino = 428
