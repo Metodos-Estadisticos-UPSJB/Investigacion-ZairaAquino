@@ -24,7 +24,7 @@ Finalizado. Se ha completado la organización del repositorio, la documentación
 - Zaira Stephany Aquino Fernandez
 - Medicina Humana
 - Universidad Privada San Juan Bautista
-- Grupo 05
+- Grupo 06
 - Periodo académico 2026-2
 
 ## Estructura del repositorio
